@@ -1,0 +1,8 @@
+[project]
+name = "zona-mcp"
+version = "0.1.0"
+description = "An MCP server for the Zona catalog"
+requires-python = ">=3.14"
+dependencies = [
+    "mcp>=1,<2",
+]
