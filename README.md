@@ -1,6 +1,6 @@
 # zona-mcp
 
-Search Zona's movies, series, and games from an MCP client. Filter releases by audio, subtitles, size, seeds, and peers.
+Search [Zona](https://zona.pub/) for movies, series, and games from an MCP client. Filter releases by audio, subtitles, size, seeds, and peers.
 
 ## OpenCode
 
