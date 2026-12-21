@@ -5,4 +5,5 @@ description = "An MCP server for the Zona catalog"
 requires-python = ">=3.14"
 dependencies = [
     "mcp>=1,<2",
+    "pydantic>=2,<3",
 ]
