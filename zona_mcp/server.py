@@ -3,10 +3,10 @@ import asyncio
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 
-from src import catalog, releases
-from src.common import CatalogID, Category, Limit, Offset, Page
-from src.discovery import MatchPage, find_matches
-from src.release_details import ReleaseDetails, get_release
+from zona_mcp import catalog, releases
+from zona_mcp.common import CatalogID, Category, Limit, Offset, Page
+from zona_mcp.discovery import MatchPage, find_matches
+from zona_mcp.release_details import ReleaseDetails, get_release
 
 server = FastMCP(
     "zona-mcp",
@@ -99,3 +99,7 @@ async def get_release_details(
     return await asyncio.to_thread(
         get_release, category, release_id, file_offset, file_limit
     )
+
+
+def main() -> None:
+    server.run(transport="stdio")

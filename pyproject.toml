@@ -1,9 +1,26 @@
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
 [project]
 name = "zona-mcp"
 version = "0.1.0"
 description = "An MCP server for the Zona catalog"
+authors = [{ name = "github-main-user" }]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.14"
 dependencies = [
     "mcp>=1,<2",
     "pydantic>=2,<3",
 ]
+
+[project.scripts]
+zona-mcp = "zona_mcp.server:main"
+
+[project.urls]
+Repository = "https://github.com/github-main-user/zona-mcp"

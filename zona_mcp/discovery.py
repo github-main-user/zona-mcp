@@ -1,8 +1,8 @@
 from pydantic import BaseModel, Field
 
-from src.catalog import CatalogFilters, CatalogItem, search_catalog
-from src.common import Category
-from src.releases import Release, ReleaseFilters, search_releases
+from zona_mcp.catalog import CatalogFilters, CatalogItem, search_catalog
+from zona_mcp.common import Category
+from zona_mcp.releases import Release, ReleaseFilters, search_releases
 
 DIRECT_JOIN_LIMIT = 1000
 SCAN_BATCH = 100

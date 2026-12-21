@@ -3,7 +3,7 @@ from typing import Annotated, Any
 
 from pydantic import BaseModel, ConfigDict, Field, validate_call
 
-from src.common import CatalogID, Category, Offset, Page, select
+from zona_mcp.common import CatalogID, Category, Offset, Page, select
 
 
 class CatalogFilters(BaseModel):

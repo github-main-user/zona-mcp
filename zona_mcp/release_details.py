@@ -2,7 +2,7 @@ import json
 
 from pydantic import BaseModel
 
-from src.common import Category, Page, select
+from zona_mcp.common import Category, Page, select
 
 
 class ReleaseFile(BaseModel):

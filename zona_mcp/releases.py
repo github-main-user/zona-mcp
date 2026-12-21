@@ -5,7 +5,7 @@ from urllib.parse import parse_qs, unquote, urlsplit
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from src.common import Category, Page, select
+from zona_mcp.common import Category, Page, select
 
 
 class ReleaseFilters(BaseModel):
